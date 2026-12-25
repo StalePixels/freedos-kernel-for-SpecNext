@@ -4,3 +4,4 @@
 ci_*.sh text eol=lf
 .github/workflows/*.yml text eol=lf
 test/** binary diff
+boot/boot32lb86.asm text eol=lf
