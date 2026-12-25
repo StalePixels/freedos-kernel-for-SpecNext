@@ -1,3 +1,23 @@
+# FreeDOS kernel for SpecNext
+
+FreeDOS boot code for PCs with an 8086 or 8088. The FreeDOS boot sector that this code comes from needs a 386. [PCXT](https://github.com/StalePixels/PCXT-for-SpecNext) and [Next186 PC](https://github.com/StalePixels/next186-for-SpecNext), our PC cores for the ZX Spectrum Next, start FreeDOS with it.
+
+This is a changed copy of **[FreeDOS kernel](https://github.com/FDOS/kernel)**. For the original project, its documentation and its issues, go there.
+
+## What we changed
+
+The branch `specnext` is the original at commit [`4b1a88d`](https://github.com/FDOS/kernel/commit/4b1a88d) with these changes:
+
+- `boot/boot32lb86.asm` is the FAT32 LBA boot sector for the 8086, from `boot/boot32lb.asm`.
+- `boot/fat32lba.inc` finds and loads `KERNEL.SYS`. The boot ROMs of both cores use it.
+- `.gitattributes` keeps the line ends of these two files.
+
+[See every changed line](https://github.com/StalePixels/freedos-kernel-for-SpecNext/compare/4b1a88d...specnext). The licences are those of the original.
+
+---
+
+The README of the original project follows.
+
 fd kernel
 =========
 
